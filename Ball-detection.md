@@ -15,3 +15,7 @@ We decide to use [OpenCV](http://www.opencv.org) library because of it's power a
 <img src="https://github.com/andreynech/linejudge/blob/master/data/images/screenshots/bkgnd-removal.png" width="100%">
 <br>
 Corresponding piece of code could be found in [find_ball_color.py](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L98)
+
+1. Use extracted foreground image (which is black and white, where black is background and white - foreground) as a mask on original frame to keep only moving areas. We [use bitwise and operation to achieve this](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L115).
+
+1. Removing all pixels which are not in certain color range (close to the ball color). For this purposes we convert image to HSV color space and [perform thresholding](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L122). More details on this approach could be found in the [tennis ball recognition tutorial from Elphel folks](http://wiki.elphel.com/index.php?title=OpenCV_Tennis_balls_recognizing_tutorial).
