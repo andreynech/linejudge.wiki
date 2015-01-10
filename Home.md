@@ -10,5 +10,5 @@ By positioning several connected Edison-boards with attached cameras around the 
 In addition (not a part of this proposal), presence of stationary cameras around the court allows further interesting solutions. For example, it is much easier to navigate autonomous ball collecting robot using external cameras instead of on-board sensors. Such solutions could be offered as a complimentary extensions to the electronic line judgment system.
 
 The following documents provide more details on the realization approach:
-* Ball detection
+* [Ball detection](Ball_detection)
 * Trajectory approximation
