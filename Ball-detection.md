@@ -18,4 +18,11 @@ Corresponding piece of code could be found in [find_ball_color.py](https://githu
 
 1. Use extracted foreground image (which is black and white, where black is background and white - foreground) as a mask on original frame to keep only moving areas. We [use bitwise and operation to achieve this](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L115).
 
-1. Removing all pixels which are not in certain color range (close to the ball color). For this purposes we convert image to HSV color space and [perform thresholding](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L122). More details on this approach could be found in the [tennis ball recognition tutorial from Elphel folks](http://wiki.elphel.com/index.php?title=OpenCV_Tennis_balls_recognizing_tutorial).
+1. Removing all pixels which are not in certain color range (close to the ball color). For this purposes we convert image to HSV color space and [perform thresholding](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L122). More details on this approach could be found in the [tennis ball recognition tutorial from Elphel folks](http://wiki.elphel.com/index.php?title=OpenCV_Tennis_balls_recognizing_tutorial). It results in the following image:
+<img src="https://github.com/andreynech/linejudge/blob/master/data/images/screenshots/hsv-thresholding.png" width="100%">
+<br>
+The main problem here is selecting appropriate color range. It is difficult to make it work robust under changing light conditions. For this prototype we are manually tuning the color range. In the future we will apply some machine-learning algorithms to automatically adapt to changing lighting conditions.
+
+3. Perform [morphological open/close operations](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L78) to make the ball image more homogeneous.
+
+4. Apply either Hough circle detection algorithm or using CV's contour detection functionality to find ball position on the screen.
