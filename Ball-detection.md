@@ -11,4 +11,7 @@ We assume that there will be several devices (camera+computer) installed on the 
 
 We decide to use [OpenCV](http://www.opencv.org) library because of it's power and optimizations for Intel platform. The following list represents main steps of the ball recognition algorithm.
 
-1. Remove static background. Most of the frame content is static because camera is looking at the certain part of the court. It is beneficial to exclude such static parts from processing. This step is done by [cv2.BackgroundSubtractorMOG()](http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_video/py_bg_subtraction/py_bg_subtraction.html) function [documented here](http://docs.opencv.org/modules/video/doc/motion_analysis_and_object_tracking.html?highlight=backgroundsubtractormog#backgroundsubtractormog).
+1. Remove static background. Most of the frame content is static because camera is looking at the certain part of the court. It is beneficial to exclude such static parts from processing. This step is done by [cv2.BackgroundSubtractorMOG()](http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_video/py_bg_subtraction/py_bg_subtraction.html) function [documented here](http://docs.opencv.org/modules/video/doc/motion_analysis_and_object_tracking.html?highlight=backgroundsubtractormog#backgroundsubtractormog). The following image represents the result of background subtraction.
+<img src="https://github.com/andreynech/linejudge/blob/master/data/images/screenshots/bkgnd-removal.png" width="100%">
+<br>
+Corresponding piece of code could be found in [find_ball_color.py](https://github.com/andreynech/linejudge/blob/master/src/find_ball_color.py#L98)
