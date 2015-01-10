@@ -1,1 +1,1 @@
-[Tennis line judge](https://communities.intel.com/docs/DOC-23606) for Intel MakeItPro challenge.
+[Tennis line judge](https://communities.intel.com/docs/DOC-23606) for Intel's [MakeItPro challenge](http://makeitpro.intel.com/).
