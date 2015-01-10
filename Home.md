@@ -7,4 +7,8 @@ Small size, cloud connectivity, computation power and x86-optimized image proces
 
 By positioning several connected Edison-boards with attached cameras around the court it is possible to obtain flying ball images from different view points. Using consumer grade web-cameras with 30 to 60 frames per second video acquisition in conjunction with advanced approximation algorithms might provide an acceptable solution for reasonable price. For the prototype development, two Edison/Arduino Breakout Kit/camera modules will be enough to estimate precision of such system.
 
-In addition (not a part of this proposal), presence of stationary cameras around the court allows further interesting solutions. For example, it is much easier to navigate autonomous ball collecting robot using external cameras instead of on-board sensors. Such solutions could be offered as a complimentary extensions to the electronic line judgement system.
+In addition (not a part of this proposal), presence of stationary cameras around the court allows further interesting solutions. For example, it is much easier to navigate autonomous ball collecting robot using external cameras instead of on-board sensors. Such solutions could be offered as a complimentary extensions to the electronic line judgment system.
+
+The following documents provide more details on the realization approach:
+* Ball detection
+* Trajectory approximation
