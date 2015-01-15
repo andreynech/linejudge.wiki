@@ -11,6 +11,6 @@ In addition (not a part of this proposal), presence of stationary cameras around
 
 The following documents provide more details on the realization approach:
 * [Ball detection](Ball-detection)
-* Mapping from camera coordinate space to court coordinate space
-* Trajectory approximation
+* [Trajectory extrapolation](Trajectory-extrapolation)
 * Touch point calculation
+* Mapping from camera coordinate space to court coordinate space
