@@ -1,0 +1,7 @@
+# Motivation
+Tennis balls are moving very fast (up to ~250km/h). It means that there is quite a distance the ball travels between two camera frames. It complicates the precise detection of the point where the ball touches the court. We are using interpolation/extrapolation techniques to predict the trajectory between last frame where the ball was above the ground and possibly missed point where it touches the cort.
+
+# Ball motion simulation
+To simplify and speed up the development we crated simple simulator of the ball flying in the gravity field with different start conditions (speed and angle). So we can use simulation results to experiment with different interpolation/extrapolation techniques to find the most suitable solution. The simulation could be found in the [motion.py](https://github.com/andreynech/linejudge/blob/master/src/motion.py). Implementation generates the set of points which can be stored in the file and visualised using for example gnuplot. There is corresponding script file available for it - [gen_motion_data.sh](https://github.com/andreynech/linejudge/blob/master/src/gen_motion_data.sh). The following picture represnts one particular data set.
+<img src="https://github.com/andreynech/linejudge/blob/master/data/images/screenshots/trajectory.png" width="100%">
+There are 5 attempts with random initial conditions. We also simulate the motion after bumping on the court.
