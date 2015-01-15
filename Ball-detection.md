@@ -8,7 +8,9 @@ As a trade-off between price and performance, we decide to use [PlayStation3 Eye
 
 # Detection algorithm
 
-We assume that there will be several devices (camera+computer) installed on the court each one is responsible for particular line. We also assume that device position is well known. For the first prototype, we will simply install the device at known position. Later, we can automatically deduce the camera position by recognizing lines on the court. 
+We assume that there will be several devices (camera+computer) installed on the court each one is responsible for particular line. We also assume that device position is well known. For the first prototype, we will simply install the device at known position. Later, we can automatically deduce the camera position by recognizing lines on the court.
+
+For test and development purposes, we made several videos from different viewpoints which could be found in project's [data/video/fuerte](https://github.com/andreynech/linejudge/tree/master/data/video/fuerte) directory.
 
 We decide to use [OpenCV](http://www.opencv.org) library because of it's power and optimizations for Intel platform. The following list represents main steps of the ball recognition algorithm.
 
