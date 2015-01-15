@@ -10,7 +10,7 @@ By positioning several connected Edison-boards with attached cameras around the 
 In addition (not a part of this proposal), presence of stationary cameras around the court allows further interesting solutions. For example, it is much easier to navigate autonomous ball collecting robot using external cameras instead of on-board sensors. Such solutions could be offered as a complimentary extensions to the electronic line judgment system.
 
 The following documents provide more details on the realization approach:
-* [Ball detection](Ball-detection)
-* [Trajectory extrapolation](Trajectory-extrapolation)
-* Touch point calculation
+* [Ball detection](Ball-detection) is performed to collect motion information for further touch-point calculation
+* [Trajectory extrapolation](Trajectory-extrapolation) uses detected ball positions in different camera frames and deduce (extrapolate) the trajectory for touch-point calculation
+* [Touch point calculation](Touch-point-calculation) uses deduced trajectory before and after the bounce to precisely calculate the touch-point
 * Mapping from camera coordinate space to court coordinate space
