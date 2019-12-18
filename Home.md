@@ -1,5 +1,5 @@
 # Introduction
-<img src="https://communities.intel.com/servlet/JiveServlet/showImage/102-23606-3-241049/tennis-line-judge.jpg" width="256">
+<img src="https://github.com/andreynech/linejudge/raw/master/data/images/in.jpg">
 
 Electronic line judge proved to be useful in tennis. However, currently available systems are prohibitively expensive for average tennis clubs (around $150K per court).
 
